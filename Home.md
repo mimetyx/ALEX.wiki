@@ -9,4 +9,4 @@
 * [Git](https://swcarpentry.github.io/git-novice)
 * [Tiled Basics](https://www.youtube.com/watch?v=ZwaomOYGuYo)
 * [Object Layers with Tiled](https://www.youtube.com/watch?v=mJZQabPyTHo)
-* [Parallax Scrolling in under 3 minutes! Godot 3.2 tutorial] (https://youtu.be/f8z4x6R7OSM)
+* [Parallax Scrolling in under 3 minutes! Godot 3.2 tutorial](https://youtu.be/f8z4x6R7OSM)
